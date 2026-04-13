@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable"
+              xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <Extern href="stdidcmd.h"/>
+  <Extern href="vsshlids.h"/>
+
+  <Commands package="guidCodeJumperPackage">
+
+    <Groups>
+      <Group guid="guidCodeJumperCmdSet" id="CodeJumperMenuGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_CTXT_CODEWIN"/>
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidCodeJumperCmdSet" id="JumpToTargetCommandId" priority="0x0100" type="Button">
+        <Parent guid="guidCodeJumperCmdSet" id="CodeJumperMenuGroup"/>
+        <Strings>
+          <ButtonText>Jump to Target</ButtonText>
+        </Strings>
+      </Button>
+
+      <Button guid="guidCodeJumperCmdSet" id="JumpToSecondaryTargetCommandId" priority="0x0101" type="Button">
+        <Parent guid="guidCodeJumperCmdSet" id="CodeJumperMenuGroup"/>
+        <Strings>
+          <ButtonText>Jump to Secondary Target</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+
+  </Commands>
+
+  <KeyBindings>
+    <KeyBinding guid="guidCodeJumperCmdSet" id="JumpToTargetCommandId"
+                editor="guidVSStd97" key1="J" mod1="Control Alt Shift"/>
+    <KeyBinding guid="guidCodeJumperCmdSet" id="JumpToSecondaryTargetCommandId"
+                editor="guidVSStd97" key1="H" mod1="Control Alt Shift"/>
+  </KeyBindings>
+
+  <Symbols>
+    <GuidSymbol name="guidCodeJumperPackage" value="{7A3E4BC4-4D2F-4B5A-9C3E-1F6D8A2B5C7E}" />
+
+    <GuidSymbol name="guidCodeJumperCmdSet" value="{8B4F5DC6-3E1A-4C7D-B2F9-5A6E3D4C8B1F}">
+      <IDSymbol name="CodeJumperMenuGroup" value="0x1020" />
+      <IDSymbol name="JumpToTargetCommandId" value="0x0100" />
+      <IDSymbol name="JumpToSecondaryTargetCommandId" value="0x0101" />
+    </GuidSymbol>
+  </Symbols>
+
+</CommandTable>
